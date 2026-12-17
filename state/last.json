@@ -1,13 +1,15 @@
 {
- "at": "2026-12-17T01:00:51.073172+00:00",
+ "at": "2026-12-17T06:59:42.510885+00:00",
  "log": [
-  "01:00:49 \ud83e\udec0 heartbeat begin",
-  "01:00:50 getUpdates failed: <urlopen error [Errno 104] Connection reset by peer>",
-  "01:00:50 lookup_socials: HTTP Error 400: Bad Request",
-  "01:00:50 list_conversations: HTTP Error 400: Bad Request",
-  "01:00:50 query_activity: HTTP Error 400: Bad Request",
-  "01:00:51 crm: HTTP Error 400: Bad Request",
-  "01:00:51 sweep done \u2014 0 texts sniffed",
-  "01:00:51 \ud83e\udec0 heartbeat complete"
+  "06:59:37 \ud83e\udec0 heartbeat begin",
+  "06:59:41 getUpdates failed: HTTP Error 401: Unauthorized",
+  "06:59:41 lookup_socials: HTTP Error 400: Bad Request",
+  "06:59:41 list_conversations: HTTP Error 400: Bad Request",
+  "06:59:41 query_activity: HTTP Error 400: Bad Request",
+  "06:59:42 crm: HTTP Error 400: Bad Request",
+  "06:59:42 sweep done \u2014 0 texts sniffed",
+  "06:59:42 night shift: HTTP Error 400: Bad Request",
+  "06:59:42 telegram failed: HTTP Error 401: Unauthorized",
+  "06:59:42 \ud83e\udec0 heartbeat complete"
  ]
 }
